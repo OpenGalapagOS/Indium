@@ -41,7 +41,7 @@ This repository has three branches, and no `preview` or `release`.
 4. **Do not press "Sync fork" on GitHub.** It looks for the upstream branch by name, so on `main` it
    can merge upstream past `sync`, with everything that is kept out.
 5. **Name this repository when you open a pull request.** In a fork `gh pr create` offers upstream
-   first: run `gh repo set-default OpenGalapagOS/indium` once in each clone.
+   first: run `gh repo set-default OpenGalapagOS/Indium` once in each clone.
 6. **A workflow's own token may not push a change to a workflow file.** When upstream changed one,
    "Upstream sync" fails and lists it. Do the steps of 3 then, with your own credentials.
 

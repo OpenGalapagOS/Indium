@@ -1,4 +1,4 @@
-# indium
+# Indium
 
 [English](../../README.md) · **한국어**
 
