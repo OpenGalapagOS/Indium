@@ -1,0 +1,2 @@
+# Files of upstream's that are kept out of this branch, because of their licence. Written by
+# merge-upstream.sh; do not edit. The rule is in barred.sh.
