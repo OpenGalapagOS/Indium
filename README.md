@@ -1,3 +1,17 @@
+> **This is a fork.** OpenGalapagOS keeps this fork of
+> [darlinghq/indium](https://github.com/darlinghq/indium) for
+> [GalapagOS](https://github.com/OpenGalapagOS/GalapagOS). It is an independent implementation of
+> Metal's API on Vulkan, and Iridium, the translator of Metal's compiled shaders. It is not affiliated
+> with, endorsed by or sponsored by Apple Inc.
+>
+> Upstream's code comes in through the branch `sync`, and our changes are on `develop`. Upstream's
+> files keep upstream's licence ([0BSD](LICENSE)), also when they are changed here. A new file
+> says its own.
+>
+> What follows is upstream's own README. [한국어](docs/locales/README_ko.md)
+>
+> Metal and macOS are trademarks of Apple Inc., registered in the U.S. and other countries.
+
 # Indium
 A Metal implementation on top of Vulkan. Implements a C++ API similar to the official Metal C++ API. This is meant to be a library used internally by
 an ABI-compatible implementation of Metal. It is NOT a drop-in replacement
