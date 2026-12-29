@@ -1,0 +1,8 @@
+# Where this fork comes from, and the one place that names it. Sourced by the scripts beside it.
+upstream_url=https://github.com/darlinghq/indium
+upstream_branch=main
+
+# Files that barred.sh is to keep out although no pattern finds them, and files that only mention
+# the GPL. Each with its reason.
+barred_by_hand=()
+mentions_only=()
